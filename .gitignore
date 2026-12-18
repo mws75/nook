@@ -1,0 +1,18 @@
+# Build output
+.build*/
+build/
+*.xcuserstate
+.swiftpm/
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Local settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# Projects and exported pictures are personal; keep them out of the repo
+*.nook
