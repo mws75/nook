@@ -2,6 +2,8 @@
 
 A native Mac app for designing a real apartment in 3D. Trace your floor plan, furnish it the way you would in The Sims, and let Nook suggest layouts. Everything is to scale and stays on your Mac.
 
+![Nook showing the sample apartment in 3D](docs/screenshot.jpg)
+
 Needs an Apple Silicon Mac with macOS 26 and Xcode 26.
 
 ## Set it up with Claude Code
